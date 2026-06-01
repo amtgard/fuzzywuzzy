@@ -6,14 +6,14 @@ Fuzzy string matching for PHP, based on the [python library](https://github.com/
 
 ## Requirements
 
-* PHP 5.4 or higher
+* PHP 8.1 or higher
 
 ## Installation
 
 Using [Composer](http://getcomposer.org/)
 
 ```
-composer require wyndow/fuzzywuzzy
+composer require amtgard/fuzzywuzzy
 ```
 
 ## Usage
@@ -100,6 +100,24 @@ You can also pass additional parameters to `extractOne` to make it use a specifi
 ## Caveats
 
 Unicode strings may produce unexpected results. We intend to correct this in future versions.
+
+## Developer
+
+### Running Tests
+
+To run the unit tests, use the PHPUnit binary:
+
+```bash
+./bin/phpunit
+```
+
+### Checking Coverage
+
+To check code coverage with PHPUnit (requires Xdebug configured with coverage mode enabled):
+
+```bash
+XDEBUG_MODE=coverage ./bin/phpunit --coverage-text
+```
 
 ## Further Reading
 

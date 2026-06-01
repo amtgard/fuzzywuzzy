@@ -15,7 +15,7 @@ class StringProcessor
      */
     public static function nonAlnumToWhitespace($str)
     {
-        return preg_replace('/(?i)\W/u', ' ', $str);
+        return preg_replace('/(?i)\W/u', ' ', (string)$str);
     }
 
     /**
@@ -24,7 +24,7 @@ class StringProcessor
      */
     public static function upcase($str)
     {
-        return strtoupper($str);
+        return strtoupper((string)$str);
     }
 
     /**
@@ -33,7 +33,7 @@ class StringProcessor
      */
     public static function downcase($str)
     {
-        return strtolower($str);
+        return strtolower((string)$str);
     }
 
     /**
@@ -63,6 +63,6 @@ class StringProcessor
      */
     public static function strip($str, $chars = " \t\n\r\0\x0B")
     {
-        return trim($str, $chars);
+        return trim((string)$str, $chars);
     }
 }
