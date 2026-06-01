@@ -33,7 +33,7 @@ class Utils
      */
     public static function fullProcess($str, $forceAscii = true)
     {
-        if (empty ($str)) { return ''; }
+        if (is_null($str) || $str === '') { return ''; }
 
         # TODO: Force ascii, if true
 
